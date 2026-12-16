@@ -1,0 +1,27 @@
+{
+  "records_processed": 30000,
+  "missing_values_before": {
+    "delivery_minutes": 2435,
+    "order_amount": 2329,
+    "distance_km": 2401
+  },
+  "missing_values_after": {
+    "delivery_minutes": 0,
+    "order_amount": 0,
+    "distance_km": 0
+  },
+  "standard_deviation_before": {
+    "delivery_minutes": 9.959363233345925,
+    "order_amount": 120.25882840296417,
+    "distance_km": 1.96004351740288
+  },
+  "standard_deviation_after": {
+    "delivery_minutes": 9.970692031380857,
+    "order_amount": 120.25852455702876,
+    "distance_km": 1.9627741346493088
+  },
+  "method": "forward fill followed by backward fill",
+  "caution": "Fill assumes adjacent records are suitable donors; validate this for real data.",
+  "elapsed_seconds": 0.1202,
+  "output_file": "outputs\\food_delivery_imputed.csv"
+}

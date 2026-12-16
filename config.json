@@ -1,0 +1,13 @@
+{
+  "record_count": 30000,
+  "random_seed": 42,
+  "missing_rate": 0.08,
+  "input_file": "data/food_delivery_dirty.csv",
+  "output_file": "outputs/food_delivery_imputed.csv",
+  "report_file": "outputs/imputation_report.json",
+  "numeric_columns": [
+    "delivery_minutes",
+    "order_amount",
+    "distance_km"
+  ]
+}
